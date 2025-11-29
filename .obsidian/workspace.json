@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "a8e22eb6213329aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "fa77d670b123febc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9cee8527e479beea",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "attachments/Pasted image 20251127200231.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20251127200231"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "97bbddd3ef75c6c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "ceeb8ed6fbba6a67",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9b04c8c66c5acb63",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e1cb6e0f69cd4ed3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b12ead8fae1f1ace",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 486.50418853759766
+  },
+  "right": {
+    "id": "1725faa92f77bc6b",
+    "type": "split",
+    "children": [
+      {
+        "id": "d4378f73e4f13820",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b8c8dd26a203892e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "rosnou/English/English index.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for English index"
+            }
+          },
+          {
+            "id": "5cdfb1ae97f77722",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "lgu/pedagogy/Содержание образования. Компоненты содержания образования.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Содержание образования. Компоненты содержания образования"
+            }
+          },
+          {
+            "id": "daafa87d45def809",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1f44d35b03e1825c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "lgu/pedagogy/Содержание образования. Компоненты содержания образования.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Содержание образования. Компоненты содержания образования"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "9b04c8c66c5acb63",
+  "lastOpenFiles": [
+    "attachments/telegram-cloud-photo-size-2-5278620038237721360-y.jpg",
+    "attachments/Pasted image 20251127194938.png",
+    "Организационно-методологические основы научных исследований/N3 Процедура защиты диссертации.md",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721354-y.jpg",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721349-y.jpg",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721343-y.jpg",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721341-y.jpg",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721338-y.jpg",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721339-y.jpg",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721337-y 1.jpg",
+    "attachments/telegram-cloud-photo-size-2-5278620038237721337-y.jpg",
+    "attachments/Pasted image 20251127200231.png",
+    "storage/lgu/pedagogy/index.md",
+    "rosnou/English/en_articles/335815247/Learning Management System LMS among University/Learning Management System LMS among University.pdf",
+    "rosnou/English/en_articles/335815247/The_Impact_of_AI_and_LMS_Integration_on_the_Future_of_Higher_Education/~$e_Impact_of_AI_and_LMS_Integration_on_the_Future_of_Higher_Education_gist.docx",
+    "rosnou/English/en_articles/335815247/Learning Management System LMS among University/~$arning Management System LMS among University_gist.docx",
+    "rosnou/disser/disser index.md",
+    "rosnou/disser/pishem_disser.md",
+    "rosnou/disser/disser tips.md",
+    "rosnou/disser/idem k nauchrukam.md",
+    "rosnou/disser/Диссертация как явление.md",
+    "rosnou/disser/disser files/Паспорт научной специальности 5.8.7.pdf",
+    "rosnou/disser/related articles/Профессионально-личностное развитие педагогических работников в условиях цифровой образовательной среды Поддуба Светлана Григорьевна.pdf",
+    "rosnou/English/en_articles/335815247/The_Impact_of_AI_and_LMS_Integration_on_the_Future_of_Higher_Education/~$e_Impact_of_AI_and_LMS_Integration_on_the_Future_of_Higher_Education_tranlation.docx",
+    "rosnou/disser/related articles/Модели и методы проектирования программных аналитических комплексов с декартово замкнутой категорией_автореферат.pdf",
+    "rosnou/disser/related articles/Содержание инновационной образовательной среды Ядров К. П..pdf",
+    "rosnou/disser/Ключевые слова для специальности 5.8.7 (13.00.08).md",
+    "rosnou/disser/related articles",
+    "rosnou/Организационно-методологические основы научных исследований/№1 Задание в рамказ практического занятия  1-2025.md",
+    "rosnou/disser",
+    "rosnou/Организационно-методологические основы научных исследований/№2 лекция Этапы работы над диссертацией. Технология работы с научными текстами..md",
+    "rosnou/Организационно-методологические основы научных исследований/Организационно-методологические основы научных исследований index.md",
+    "rosnou/История и флософия науки/Этос.md",
+    "rosnou/Организационно-методологические основы научных исследований/Untitled.md",
+    "rosnou/rosnou index.md",
+    "rosnou/История и флософия науки/История и флософия науки index.md",
+    "rosnou/История и флософия науки/1 практическое занятие.md",
+    "rosnou/English/English index.md",
+    "rosnou/English/Lesson 1.md",
+    "storage/lgu/pedagogy/Становление и развитие педагогической аксиологии.md",
+    "storage/Pedagogy/Authors/Виталий Александрович Сластенин.md",
+    "storage/Список вузов на поступление.md",
+    "storage/lgu/pedagogy/Идея ценностей и ее развитие в зарубежной философии и педагогике.md",
+    "storage/lgu/pedagogy/Природа и структура волевого действия. Функции воли. Волевой акт. Волевые качества личности.md",
+    "storage/lgu/pedagogy/Обучение как педагогическая категория и целостная система.md",
+    "storage/lgu/pedagogy/Способности и задатки. Классификация способностей. Развитие способностей.md"
+  ]
+}
